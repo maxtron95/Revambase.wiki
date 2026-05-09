@@ -6,7 +6,7 @@ This is where documentation about the extension can be found.
 
 * [Readme](https://github.com/maxtron95/Revambase)
 * [How To](https://github.com/maxtron95/Revambase/wiki/How-To)
-* Reference
+* [Reference](https://github.com/maxtron95/Revambase/wiki/Reference)
 
 ## Tutorials
 
