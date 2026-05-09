@@ -5,7 +5,7 @@ This is where documentation about the extension can be found.
 ## Links
 
 * [Readme](https://github.com/maxtron95/Revambase)
-* FAQ
+* [How To](https://github.com/maxtron95/Revambase/wiki/How-To)
 * Reference
 
 ## Tutorials
