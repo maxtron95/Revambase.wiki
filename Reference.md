@@ -61,7 +61,7 @@ Plugin settings. Available only when plugin is not connected.
 
 ![3D Viewport Panel](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-viewport.png)
 
-(WIP)
+The main panel of the addon. Used to start and monitor the plugin connection, and a utility menu with things that don't have better place to appear.
 ***
 </details>
 
@@ -74,23 +74,23 @@ Plugin settings. Available only when plugin is not connected.
 
 ![Image Editor Panel](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-image.png)
 
-(WIP)
+Used to command Aseprite. Most of the items are disabled when the plugin is not connected.
 
 ***
 </details>
 
 # Preferences
 
-Location: ``Blender > Edit > Preferences > Addons``, Use search to find it quickly.
+``Location``: Blender > Edit > Preferences > Addons, Use search to find it quickly.
 
 ![Sync Settings Window](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-preferences.png)
 
 Addon settings, don't forget to press "Save User Settings" in hamburger icon to make these apply to new files. The first section is the same as any other Blender addon, including the Uninstall button... which uninstalls the addon.
 
 <details>
-<summary>Aseprite</summary>
+<summary>Aseprite (Editor)</summary>
 
-## Aseprite
+## Aseprite (Editor)
 * ``Executable`` Path to Aseprite program. It will be launched by some Revambase operators. If not specified, auto-detected
 path is used.
 
