@@ -52,7 +52,32 @@ Plugin settings. Available only when plugin is not connected.
 
 # Blender
 
+<details>
+<summary>3D Viewport</summary>
+
+## 3D Viewport
+
+``Location`` : Blender > 3D Viewport > N-Panel > Pribambase
+
+![3D Viewport Panel](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-viewport.png)
+
 (WIP)
+***
+</details>
+
+<details>
+<summary>UV/Image Editor</summary>
+
+## UV/Image Editor
+
+``Location`` : Blender > UV Editor > N-Panel > Pribambase, same for Image Editor
+
+![Image Editor Panel](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-image.png)
+
+(WIP)
+
+***
+</details>
 
 # Preferences
 
@@ -60,7 +85,22 @@ Location: ``Blender > Edit > Preferences > Addons``, Use search to find it quick
 
 ![Sync Settings Window](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-preferences.png)
 
-Addon settings, don't forget to press "Save User Settings" in hamburger icon to make these apply to new files. The first section is the same as any other blender addon, including the Uninstall button... which uninstalls the addon.
+Addon settings, don't forget to press "Save User Settings" in hamburger icon to make these apply to new files. The first section is the same as any other Blender addon, including the Uninstall button... which uninstalls the addon.
+
+<details>
+<summary>Aseprite</summary>
+
+## Aseprite
+* ``Executable`` Path to Aseprite program. It will be launched by some Revambase operators. If not specified, auto-detected
+path is used.
+
+* ``Auto-detected`` An auto-detected standard distribution of Aseprite (if there's any). If there's no custom path specified, it will
+be the one launched from Revambase operators.
+
+* ``Install Aseprite Extension`` Installs an extension to Aseprite, that makes it possible to communicate with Blender.
+
+***
+</details>
 
 <details>
 <summary>UV Map</summary>
