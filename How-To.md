@@ -1,6 +1,6 @@
 This doc focuses on providing minimal example to serve as starting point, rather than going into things. Revambase is supposed to be used as an extension of Blender's own functionality and workflow, but teaching that is beyond the project scope.
 
-## How Do I...
+# How Do I...
 
 <details>
 <summary>Start Painting Textures With Aseprite</summary>
