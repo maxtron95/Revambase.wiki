@@ -7,6 +7,8 @@
 
 ``Location`` : Aseprite > File > Sync
 
+![Aseprite Sync Popup](https://github.com/maxtron95/Revambase/blob/main/wiki/aseprite-sync.png)
+
 Connects Aseprite to Blender when the window appears, shows status message and some options.
 
 * ``Animation`` When off, only the sprite's current frame is available to blender, via a texture with the same name as the sprite. Turning it on will create (and sync) a bunch of stuff:
@@ -37,6 +39,8 @@ Connects Aseprite to Blender when the window appears, shows status message and s
 
 ``Location`` : Aseprite > Edit > Pribambase Settings...
 
+![Sync Settings Window](https://github.com/maxtron95/Revambase/blob/main/wiki/aseprite-settings.png)
+
 Plugin settings. Available only when plugin is not connected.
 
 * ``Server/Port`` Connection settings for advanced users.
@@ -52,7 +56,9 @@ Plugin settings. Available only when plugin is not connected.
 
 # Preferences
 
-Location: ``Blender > Edit > Preferences > Addons``, Use search to find it quicker.
+Location: ``Blender > Edit > Preferences > Addons``, Use search to find it quickly.
+
+![Sync Settings Window](https://github.com/maxtron95/Revambase/blob/main/wiki/blender-preferences.png)
 
 Addon settings, don't forget to press "Save User Settings" in hamburger icon to make these apply to new files. The first section is the same as any other blender addon, including the Uninstall button... which uninstalls the addon.
 
