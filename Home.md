@@ -17,4 +17,4 @@ This is where documentation about the extension can be found.
 
 ## Forks
 
-* [Pribambase-Part2](https://github.com/Iken-O/Pribambase-Part2) by Iken-O - Experimental Pribambase fork containing changes such as conversion to the Blender extension format and directory restructuring.
+* [Pribambase-Part2](https://github.com/Iken-O/Pribambase-Part2) by Iken-O - Pribambase fork containing changes such as conversion to the Blender extension format and directory restructuring.
